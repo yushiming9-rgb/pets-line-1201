@@ -1,5 +1,5 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join } from 'node:path';
 
 // Pets Complain: One Line, One Laugh — one line, at most 140 characters.
 const ENTRY =
